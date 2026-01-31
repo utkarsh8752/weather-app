@@ -1,4 +1,4 @@
-body {
+/* body {
     margin: 0;
     padding: 0;
     font-family: Arial;
@@ -36,4 +36,89 @@ button {
 #result {
     margin-top: 20px;
     font-size: 18px;
+} */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #89CFF0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Card / Form Box */
+.container {
+    width: 90%;
+    max-width: 400px;   /* Perfect size for laptops */
+    padding: 20px;
+    text-align: center;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    border-radius: 8px;
+    border: 1px solid gray;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+/* Button */
+button {
+    width: 100%;
+    margin-top: 12px;
+    padding: 12px;
+    border: none;
+    background: #0077ff;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #005edb;
+}
+
+/* Result Text */
+#result {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+/* 📱 Mobile adjustments */
+@media (max-width: 480px) {
+    .container {
+        padding: 15px;
+        border-radius: 10px;
+    }
+
+    input, button {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    #result {
+        font-size: 16px;
+    }
+}
+
+/* 💻 Larger screens */
+@media (min-width: 900px) {
+    .container {
+        max-width: 450px;
+        padding: 30px;
+    }
+
+    #result {
+        font-size: 20px;
+    }
 }
